@@ -1,0 +1,1 @@
+This is a Game based on Brick Break Concept. I Use here HTML for text, CSS for styling and Javascript for Event Listener. Have a Fun.
